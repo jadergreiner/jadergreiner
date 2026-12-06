@@ -1,16 +1,20 @@
-## Hi there 👋
+# Jader Greiner
 
-<!--
-**jadergreiner/jadergreiner** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Engenheiro de Dados**
 
-Here are some ideas to get you started:
+Projetos e estudos em SQL, Python e Engenharia de Dados. Estou desenvolvendo prática com processamento distribuído e plataformas de nuvem; os repositórios abaixo mostram o estágio real de cada trabalho.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+
+- [SparkLens](https://github.com/jadergreiner/SparkLens) — projeto integrador de Engenharia de Dados. Está em concepção; o README registra objetivos e marcos, ainda sem funcionalidades implementadas.
+- [DataEngineer](https://github.com/jadergreiner/DataEngineer) — estudos e exercícios de Big Data com Kafka, Elastic, MongoDB e Redis.
+- [Life Learning](https://github.com/jadergreiner/life-learning) — trilhas técnicas, decisões e laboratórios de aprendizagem, incluindo práticas com AWS e Terraform.
+- [T-SQL](https://github.com/jadergreiner/T-SQL) — exemplos de consultas e scripts SQL.
+
+## Próxima evolução
+
+Publicar uma entrega ponta a ponta que seja reproduzível, com documentação de arquitetura, validações e resultados verificáveis.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/jadergreiner/)
